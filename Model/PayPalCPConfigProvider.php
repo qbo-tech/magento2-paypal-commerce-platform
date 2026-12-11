@@ -115,7 +115,6 @@ class PayPalCPConfigProvider implements \Magento\Checkout\Model\ConfigProviderIn
                         'shape' => $this->_paypalConfig->getConfigValue(\PayPal\CommercePlatform\Model\Config::XML_CONFIG_SHAPE),
                         'label' => $this->_paypalConfig->getConfigValue(\PayPal\CommercePlatform\Model\Config::XML_CONFIG_LABEL),
                     ],
-                    'authorizationBasic' => 'Basic ' . $this->_paypalApi->getAuthorizationString(),
                     'grandTotal' => $this->getGrandTotal(),
                     'customer' => [
                         'id' => $this->validateCustomerId(),
