@@ -91,7 +91,6 @@ class Api
                 'requestType' => get_class($httpRequest),
                 'statusCode' => $e->statusCode,
                 'message' => $e->getMessage(),
-                'headers' => $e->headers
             ];
 
             $this->_logger->error(__METHOD__ . ' Error: [' . $e->getMessage() . "]\n", ['errorResponse' => print_r($errorResponse, true)]);
