@@ -27,7 +27,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function emergency($message, array $context = array())
+    public function emergency($message, array $context = array()): void
     {
         $this->_logger->emergency($message, $context);
     }
@@ -40,7 +40,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function alert($message, array $context = array())
+    public function alert($message, array $context = array()): void
     {
         $this->_logger->alert($message, $context);
     }
@@ -53,7 +53,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function critical($message, array $context = array())
+    public function critical($message, array $context = array()): void
     {
         $this->_logger->critical($message, $context);
     }
@@ -67,7 +67,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function error($message, array $context = array())
+    public function error($message, array $context = array()): void
     {
         $this->_logger->error($message, $context);
     }
@@ -80,7 +80,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function warning($message, array $context = array())
+    public function warning($message, array $context = array()): void
     {
         $this->_logger->warning($message, $context);
     }
@@ -93,7 +93,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function notice($message, array $context = array())
+    public function notice($message, array $context = array()): void
     {
         $this->_logger->notice($message, $context);
     }
@@ -106,7 +106,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function info($message, array $context = array())
+    public function info($message, array $context = array()): void
     {
         $this->_logger->info($message, $context);
     }
@@ -119,7 +119,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function debug($message, array $context = array())
+    public function debug($message, array $context = array()): void
     {
         if ($this->_paypalConfig->isSetFlag(\PayPal\CommercePlatform\Model\Config::CONFIG_XML_DEBUG_MODE)) {
             $this->_logger->debug($message, $context);
@@ -135,7 +135,7 @@ class Handler implements LoggerInterface
      *
      * @return void
      */
-    public function log($level, $message, array $context = array())
+    public function log($level, $message, array $context = array()): void
     {
         $this->_logger->log($level, $message, $context);
     }
